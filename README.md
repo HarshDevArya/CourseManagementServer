@@ -4,7 +4,7 @@ This is the backend API server built with Node.js, Express, and MongoDB for the 
 
 ## 🚀 Features
 
-- **RESTful API**: Clean and consistent API endpoints
+- **RESTful API**: Clean and consistent API endpoints.
 - **Authentication**: JWT-based authentication system
 - **Database**: MongoDB with Mongoose ODM
 - **Validation**: Request validation using Joi schemas
